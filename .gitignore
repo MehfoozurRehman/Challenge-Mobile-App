@@ -14,5 +14,5 @@ web-build/
 .DS_Store
 .gitignore
 
+.env*
 !.env.example
-config.bat
